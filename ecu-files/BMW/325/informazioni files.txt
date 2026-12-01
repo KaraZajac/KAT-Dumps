@@ -1,0 +1,16 @@
+Ciao Paolo, 
+ti allego files originali di BMW 325td, centralina 0 281 001 380 
+eprom installate B58424 corrispettiva 27C512, 
+sulle eprom installate vi erano scritte le seguenti cifre:
+
+eprom 1 =   1 037 355 082 questa è la hig 
+il corrispettivo file salvato è OYB325082B.380 checksum F700
+
+eprom 2 =   1 037 355 081 questa è la low 
+il corrispettivo file salvato è OYB325081B.380 checksum 3600
+
+
+  
+In attesa dei corrispettivi file modificati vi saluto augurandovi buon lavoro
+
+Bye bye Gianluca

@@ -1,0 +1,12 @@
+Edit Log for E30 BMW M20B25 Stock ECU-173 Chip-PrtNum 1 267 355 705 (Euro).BIN created by TunerPro.
+**************************************************************************
+03/23/2011 00:24:21  Table:     Ignition Timing WOT 1 changed.
+03/23/2011 00:26:07  Table:     Ignition Timing WOT 2 changed.
+03/23/2011 00:27:42  Table:     Fuel WOT 1 changed.
+03/23/2011 00:27:50  Table:     Fuel WOT 2 changed.
+03/23/2011 01:14:49  Table:     Ignition Timing Low Load 1 changed.
+03/23/2011 01:14:52  Table:     Ignition Timing High Load 1 changed.
+03/23/2011 01:18:15  Table:     Low Load Fuelling 1 changed.
+03/23/2011 01:18:16  Table:     High Load Fuelling 1 changed.
+03/23/2011 01:24:26  Scalar:    Rev Limit(primary) changed from 6250 RPM (0x92) to 6517 RPM (0x8C).
+03/23/2011 01:24:29  Scalar:    Rev Limit(secondary) changed from 6250 RPM (0x92) to 6517 RPM (0x8C).

@@ -1,0 +1,8 @@
+Marelli
+Multijet
+MJD6JFHW01B    
+Num SW: 0192W256
+Dis FIAT: 51761332   
+------------------------------
+Cks: A642
+Size: 462848 = 0x71000

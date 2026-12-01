@@ -1,0 +1,8 @@
+
+
+	Bmw 320d con cent 205-405
+
+Numero della centralina e numero sofware è riportato del indirizzo 3FC47 a
+3FC69
+Codifica di avviamento è riportata da 3FC99 a 3FCE0
+Il SW nuovo per i debimetri mod è 009

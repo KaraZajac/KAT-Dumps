@@ -1,0 +1,8 @@
+VIN Number : WBAVD91080FG96276
+Bmw Ecu Type : BOSCH EDC16CP35/C (BMW)
+Bmw Hardware ID : 07808222
+Bmw Software ID : 07793496
+Bosch Hardware Number : 0281012707
+Bosch Software Number : 1037387658
+Programming Date : 08.10.2005
+BMW Kline Fast Mode

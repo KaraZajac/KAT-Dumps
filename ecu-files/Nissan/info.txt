@@ -1,0 +1,25 @@
+Ciao Paolo, 
+ti allego files originali di NISSAN Navara 2.5 Di 4x4 offroad 133cv, 
+centralina Zexel 28821 - Nissan Motor DC12v - Custom Eris N° 23710 VK560
+Part N° 407917 - 0 720 - Made in Japan
+
+eprom installate M27C1001, 
+sulle eprom installate vi erano scritte le seguenti cifre:
+
+
+eprom 1 =   478228     (questa era la più vicina al processore)
+             -1020 
+                 E 
+             28808 
+il corrispettivo file salvato è OYnavaraR.1020 checksum 9F89 
+
+
+eprom 2 =   478228     (questa era a lato di quella sopra)  
+             -1120 
+                 O 
+             28808 
+il corrispettivo file salvato è OYnavaraR.1120 checksum F755 
+
+  
+
+Bye bye Gianluca

@@ -1,0 +1,3 @@
+file con estensione MO2 hanno piu' gasolio e quindi sono piu' spinti. 
+File asdt394.mod/mo2 = CKS ORIGINALE HEX BA2C
+File asdt395.mod/mo2 = CKS ORIGINALE HEX 6395

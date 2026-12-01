@@ -1,0 +1,3 @@
+# Every file is kept byte for byte as it was given: no line-ending conversion, no text diffs.
+* binary
+*.md text eol=lf

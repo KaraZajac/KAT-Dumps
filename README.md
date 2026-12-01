@@ -13,8 +13,9 @@ available on the internet, rehosted as they were given, nothing left out: a mirr
 RAR archive, 2026-12-01). Original reads, modified maps, photos, notes and tool files, with their VINs and
 other data as they were.
 
-- Every archive inside them (zip and rar, at any depth) is unpacked into a folder of its own name; only the
-  10 that are damaged in the source or need a password are kept packed, as given.
+- Every archive inside them (zip, rar and 7-Zip, at any depth, also those named like an ECU file) is
+  unpacked into a folder of its own name; only the 10 that are damaged in the source or need a password
+  are kept packed, as given.
 - Car and ECU folders keep their original names; only the make level is added, with make names unified.
   Sets that were sorted by theme keep their name under each make (`Audi/AUTO/…`, `Audi/new EDC16 files/…`).
   A car in both collections is kept twice, marked `(DUMPS)` and `(youyoukiller)`.

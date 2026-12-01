@@ -1,0 +1,9 @@
+HW: 
+SW: 1037381350
+VIN nr.: VSSZZZ1PZ6R084567
+SW ver.: 
+Spare: 
+Engine: R4 2,0L EDC
+Ver.HW: 
+SW upg.: 03G906021LL 9185
+Installation: 

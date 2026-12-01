@@ -1,0 +1,13 @@
+Ciao Paolo, 
+ti allego file originale di Seat LEON TDi 150cv,anno 2002 
+centralina Bosch 0 281 010 985 Eeprom installata AM29F400BT, 
+sulla eeprom installata vi erano scritte le seguenti cifre:
+
+eprom = 0418857001 05.09.02 501_25 SL1 309  
+il corrispettivo file salvato è OYLEONB.985 checksum 7921 
+
+
+  
+In attesa del corrispettivo file modificato vi saluto augurandovi buon lavoro
+
+Bye bye Gianluca

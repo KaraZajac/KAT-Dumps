@@ -1,0 +1,15 @@
+Ciao Manuel e Paolo, 
+ti allego files originali di Golf serie 3 90CV TDi, anno 97, centralina 0 281 001 649/650 
+eprom installate B58547 
+corrispettiva 28F010, sulle eprom installate vi erano scritte le seguenti cifre:
+
+eprom 1 =   358903 LLL 650 8 questa è la low 
+il corrispettivo file salvato è OYGOLF90LB.650 checksum 69OA
+
+eprom 2 =   358904 HHH 650 8 questa è la hig 
+il corrispettivo file salvato è OYGOLF90HB.650 checksum 22FF
+
+  
+In attesa dei corrispettivi file modificati vi saluto augurandovi buon lavoro
+
+Bye bye Gianluca

@@ -1,0 +1,13 @@
+Adresse 01: Moteur        Labels: FRM\038-906-019-100.lbl
+   No. pièce: 038 906 019 FF
+   Pièce: 1,9l R4 EDC 0000SG  1449  
+   Codage: 00002
+   No. Atelier: WSC 01271  
+   VCID: 60CF5669E03BD01EF49-49D8
+   WVWZZZ1JZ2W487776     VWZ7Z0A4576523
+
+
+Bosch
+Diesel
+0281010662
+1037362734

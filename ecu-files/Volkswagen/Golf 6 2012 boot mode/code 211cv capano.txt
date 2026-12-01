@@ -1,0 +1,100 @@
+Tuesday,15,January,2013,11:48:53:32264
+VCDS Version: Release 11.11.3
+Data version: 20120401
+
+
+
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+
+
+                Address 01: Engine       Labels: 06J-907-115-CCZ.clb
+Control Module Part Number: 5K7 907 115     HW: 1K0 907 115 AA
+  Component and/or Version: 2.0l R4/4V TFSI     0010
+           Software Coding: 041B000C1C070160
+            Work Shop Code: WSC 00040 040 00001
+                      VCID: EED95061F98CA49
+4 Faults Found:
+
+008581 - Engine Coolant Temp Sensor on Radiator Outlet (G83) 
+               P2185 - 000 - Signal too High
+             Freeze Frame:
+                    Fault Status: 01100000
+                    Fault Priority: 0
+                    Fault Frequency: 1
+                    Mileage: 71933 km
+                    Time Indication: 0
+                    Date: 2114.14.30
+                    Time: 00:14:22
+
+             Freeze Frame:
+                    RPM: 0 /min
+                    Load: 0.0 %
+                    Speed: 0.0 km/h
+                    Temperature: 23.0°C
+                    Temperature: 27.0°C
+                    Absolute Pres.: 1000.0 mbar
+                    Voltage: 12.065 V
+
+000567 - Manifold Pressure / Boost Sensor (G31) 
+               P0237 - 000 - Signal too Low
+             Freeze Frame:
+                    Fault Status: 01100000
+                    Fault Priority: 0
+                    Fault Frequency: 1
+                    Mileage: 71933 km
+                    Time Indication: 0
+                    Date: 2114.14.30
+                    Time: 00:14:22
+
+             Freeze Frame:
+                    RPM: 0 /min
+                    Load: 0.0 %
+                    Speed: 0.0 km/h
+                    Temperature: 23.0°C
+                    Temperature: 27.0°C
+                    Absolute Pres.: 1010.0 mbar
+                    Voltage: 12.065 V
+
+001152 - Coolant Fan Control Circuit 1 
+               P0480 - 000 - Electrical Malfunction
+             Freeze Frame:
+                    Fault Status: 01100000
+                    Fault Priority: 0
+                    Fault Frequency: 1
+                    Mileage: 71933 km
+                    Time Indication: 0
+                    Date: 2114.14.30
+                    Time: 00:14:23
+
+             Freeze Frame:
+                    RPM: 0 /min
+                    Load: 0.0 %
+                    Speed: 0.0 km/h
+                    Temperature: 23.0°C
+                    Temperature: 27.0°C
+                    Absolute Pres.: 1010.0 mbar
+                    Voltage: 12.065 V
+
+050217 - Implausible Data Received from Steering Column Control Module 
+               U0429 - 000 - 
+             Freeze Frame:
+                    Fault Status: 01100000
+                    Fault Priority: 0
+                    Fault Frequency: 1
+                    Mileage: 71933 km
+                    Time Indication: 0
+                    Date: 2114.14.30
+                    Time: 00:14:23
+
+             Freeze Frame:
+                    RPM: 0 /min
+                    Load: 0.0 %
+                    Speed: 0.0 km/h
+                    Temperature: 23.0°C
+                    Temperature: 27.0°C
+                    Absolute Pres.: 1010.0 mbar
+                    Voltage: 12.065 V
+
+
+Readiness: 1110 0101

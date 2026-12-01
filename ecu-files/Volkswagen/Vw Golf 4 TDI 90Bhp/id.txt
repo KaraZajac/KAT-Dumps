@@ -1,0 +1,9 @@
+HW: 0281011314
+SW: 1037367051
+VIN nr.: 
+SW ver.: 39S05673
+Spare: 
+Engine: 1,9l R4 EDC  SG 
+Ver.HW: 
+SW upg.: 038906012HF 5995
+Installation: 

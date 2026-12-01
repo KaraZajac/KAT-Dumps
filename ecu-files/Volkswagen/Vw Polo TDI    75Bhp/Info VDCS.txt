@@ -1,0 +1,22 @@
+Version VCDS: FRM 12.12.1
+Version données: 20131014
+
+Samedi,21,Juin,2014,14:07:14:30835
+
+Type chassis: 9N (9N - VW Polo (2002 > 2010))
+Scanner: 01 02 03 08 09 15 17 19 25 37 44 45 46 56 76
+ 
+VIN: WVWZZZ9NZ8Y008416   Kilometrage: 154890km
+-------------------------------------------------------------------------------
+Adresse 01: Moteur        Labels: Echec redir!
+   No. pièce: 045 906 019 BP
+   Pièce: 1,4l R3 EDC 0000SG  8395  
+   Codage: 00002
+   No. Atelier: WSC 00788  
+   VCID: 64C75A79F423CC3E101-4A3A
+   WVWZZZ9NZ8Y008416     VWZ5Z0G4211103
+
+Aucun code défaut trouvé.
+Tests passés: 0 0 0 0 0 
+
+-------------------------------------------------------------------------------

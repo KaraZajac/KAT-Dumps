@@ -1,0 +1,16 @@
+Ciao Manuel e Paolo, 
+ti allego files originali di Golf serie 3 90CV TDi, anno 96, centralina 0 281 001 308/309 eprom installate B58157 (28 pin)
+corrispettiva 27C512, sulle eprom installate vi erano scritte le seguenti cifre:
+
+eprom 1 =   2 287 357 867 - 0 281 001 309 questa deve essere la low 
+il corrispettivo file salvato è OYGOLF90LB.308 checksum F400
+
+eprom 2 =   2 287 357 868 - 0 281 001 309 questa deve essere la hig 
+il corrispettivo file salvato è OYGOLF90HB.309 checksum 7D00
+
+Spero che la nominaziore del file sia come da vostri parametri, l'unica cosa che non mi è chiara
+è il numero software che non sò cosa intendiate. Nella mia nominazione non è stata inserito.
+  
+In attesa dei corrispettivi file modificati vi saluto augurandovi buon lavoro
+
+Bye bye Gianluca

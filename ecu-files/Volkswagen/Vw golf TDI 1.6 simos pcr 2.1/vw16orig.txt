@@ -1,0 +1,16 @@
+HW: CAYB
+SW: 03L906023MK
+N°.VIN: WVWZZZ1KZCW003145
+Ver.SW: 
+Pièce de rechange: 
+Moteur: 
+Ver.HW: 
+SW màj.: 03L906023MK 8818
+Système: 1,6l R4 CR td
+
+
+
+ECU Manufacturer: 	Siemens 	
+ECU type: 	PCR2.1
+ECU Hardware Number: 	03L906023MK/03L907425C
+ECU Software Number: 	SM2G0LG000000

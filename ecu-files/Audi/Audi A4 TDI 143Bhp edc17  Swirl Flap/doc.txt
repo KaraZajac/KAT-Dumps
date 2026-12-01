@@ -1,0 +1,2 @@
+Nel edc 17 gruppo VAG ci sono 3 mappe gestione swirl flaps che sono molto simili alle mappe EGR nel edc 15.
+ Per eliminare swirl flaps , basta portare queste tre mappe al valore 7782(valore max per la mappa)
